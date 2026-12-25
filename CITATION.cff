@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this artifact in your research, please cite it using the metadata below."
+title: "Cloud-Computing Workload Forecasting & Risk-Budgeted Autoscaling (research code artifact)"
+authors:
+  - family-names: Matin
+    given-names: Habib
+  - family-names: Khamforoosh
+    given-names: Keyhan
+  - family-names: Taghipanah
+    given-names: Mehdi
+  - family-names: Davoodian
+    given-names: Mohsen
+year: 2026
+version: v1.0.0
+license: MIT
+repository-code: "https://github.com/habibmatin2/cloud-computing"
+abstract: "Research code artifact for a WGAN-GP Transformer workload forecaster with calibrated
+  uncertainty connected to a risk-budgeted (mu + k*sigma) autoscaling rule, including an
+  out-of-test conformal calibration suite, closed-loop budget-rule ablation, DLinear/DeepAR
+  closed-loop baselines, a three-state energy-aware controller, a latency budget report,
+  and a Google Borg 2019 stress suite."
+keywords:
+  - cloud computing
+  - autoscaling
+  - WGAN-GP
+  - transformer
+  - conformal prediction
+  - time-series forecasting
+  - energy-aware computing
+preferred-citation:
+  type: unpublished
+  title: "Predictive Dynamic Provisioning of Server Resources via Risk Budgeting and Volatility-Adaptive Calibration"
+  authors:
+    - family-names: Matin
+      given-names: Habib
+    - family-names: Khamforoosh
+      given-names: Keyhan
+    - family-names: Taghipanah
+      given-names: Mehdi
+    - family-names: Davoodian
+      given-names: Mohsen
+  year: 2026
+  notes: "Manuscript under review."
