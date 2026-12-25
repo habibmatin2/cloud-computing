@@ -1,0 +1,142 @@
+{
+  "note": "\u06a9\u0627\u0631 \u06f2 \u0628\u0627\u0632\u062e\u0648\u0627\u0646: \u0647\u0645\u0647\u0654 \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u200c\u0647\u0627 \u062f\u0631 \u06cc\u06a9 \u062a\u062e\u0635\u06cc\u0635\u200c\u062f\u0647\u0646\u062f\u0647\u061b \u0645\u0639\u0627\u062f\u0644\u0647\u0654 (\u06f1\u06f7)\u061b \u06a9\u0641 k=z_\u03b5 \u0628\u062f\u0648\u0646 \u062a\u0646\u0638\u06cc\u0645 \u0631\u0648\u06cc test\u061b \u06af\u0631\u0645\u200c\u06a9\u0631\u062f\u0646 \u06f7\u06f2\u061b \u0645\u0639\u06cc\u0627\u0631 \u0646\u0642\u0636 load>R\u00b7c\u00b7\u03c1",
+  "z_eps": 1.6448536269514722,
+  "c": 8.0,
+  "rho": 0.85,
+  "s_start": 72,
+  "n_loop_slots": 724,
+  "series_mean": 30.31379508972168,
+  "series_max": 100.0,
+  "results": {
+    "ours": {
+      "mean_only": {
+        "SLO_violation_%": 18.23,
+        "violations": 132,
+        "n_slots": 724,
+        "total_cost": 3422,
+        "avg_cost_per_slot": 4.73,
+        "avg_replicas": 4.73,
+        "max_replicas": 11,
+        "scale_actions": 59,
+        "actions_per_hour": 0.98,
+        "replica_churn_total": 61
+      },
+      "floor": {
+        "SLO_violation_%": 1.8,
+        "violations": 13,
+        "n_slots": 724,
+        "total_cost": 4212,
+        "avg_cost_per_slot": 5.82,
+        "avg_replicas": 5.82,
+        "max_replicas": 12,
+        "scale_actions": 68,
+        "actions_per_hour": 1.13,
+        "replica_churn_total": 75
+      }
+    },
+    "lstm": {
+      "mean_only": {
+        "SLO_violation_%": 18.51,
+        "violations": 134,
+        "n_slots": 724,
+        "total_cost": 3476,
+        "avg_cost_per_slot": 4.8,
+        "avg_replicas": 4.8,
+        "max_replicas": 12,
+        "scale_actions": 65,
+        "actions_per_hour": 1.08,
+        "replica_churn_total": 66
+      },
+      "floor": {
+        "SLO_violation_%": 18.09,
+        "violations": 131,
+        "n_slots": 724,
+        "total_cost": 3483,
+        "avg_cost_per_slot": 4.81,
+        "avg_replicas": 4.81,
+        "max_replicas": 12,
+        "scale_actions": 69,
+        "actions_per_hour": 1.14,
+        "replica_churn_total": 70
+      }
+    },
+    "bilstm": {
+      "mean_only": {
+        "SLO_violation_%": 17.96,
+        "violations": 130,
+        "n_slots": 724,
+        "total_cost": 3460,
+        "avg_cost_per_slot": 4.78,
+        "avg_replicas": 4.78,
+        "max_replicas": 11,
+        "scale_actions": 82,
+        "actions_per_hour": 1.36,
+        "replica_churn_total": 84
+      },
+      "floor": {
+        "SLO_violation_%": 17.82,
+        "violations": 129,
+        "n_slots": 724,
+        "total_cost": 3467,
+        "avg_cost_per_slot": 4.79,
+        "avg_replicas": 4.79,
+        "max_replicas": 11,
+        "scale_actions": 78,
+        "actions_per_hour": 1.29,
+        "replica_churn_total": 80
+      }
+    },
+    "lstm_quantile": {
+      "mean_only": {
+        "SLO_violation_%": 16.02,
+        "violations": 116,
+        "n_slots": 724,
+        "total_cost": 3513,
+        "avg_cost_per_slot": 4.85,
+        "avg_replicas": 4.85,
+        "max_replicas": 11,
+        "scale_actions": 66,
+        "actions_per_hour": 1.09,
+        "replica_churn_total": 66
+      },
+      "floor": {
+        "SLO_violation_%": 1.93,
+        "violations": 14,
+        "n_slots": 724,
+        "total_cost": 4335,
+        "avg_cost_per_slot": 5.99,
+        "avg_replicas": 5.99,
+        "max_replicas": 13,
+        "scale_actions": 75,
+        "actions_per_hour": 1.24,
+        "replica_churn_total": 76
+      }
+    },
+    "dlinear": {
+      "mean_only": {
+        "SLO_violation_%": 15.19,
+        "violations": 110,
+        "n_slots": 724,
+        "total_cost": 3576,
+        "avg_cost_per_slot": 4.94,
+        "avg_replicas": 4.94,
+        "max_replicas": 15,
+        "scale_actions": 119,
+        "actions_per_hour": 1.97,
+        "replica_churn_total": 123
+      },
+      "floor": {
+        "SLO_violation_%": 14.78,
+        "violations": 107,
+        "n_slots": 724,
+        "total_cost": 3586,
+        "avg_cost_per_slot": 4.95,
+        "avg_replicas": 4.95,
+        "max_replicas": 15,
+        "scale_actions": 123,
+        "actions_per_hour": 2.04,
+        "replica_churn_total": 127
+      }
+    }
+  }
+}

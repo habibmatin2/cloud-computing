@@ -1,0 +1,131 @@
+{
+  "quick": false,
+  "source": "demo",
+  "k": 1.5,
+  "benchmark": [
+    {
+      "model": "WGAN-GP Transformer (ours)",
+      "RMSE": 53.171,
+      "MAPE_%": 15.29,
+      "P90_coverage_%": 92.3
+    },
+    {
+      "model": "LSTM",
+      "RMSE": 45.752,
+      "MAPE_%": 14.73,
+      "P90_coverage_%": 56.1
+    },
+    {
+      "model": "BiLSTM",
+      "RMSE": 46.864,
+      "MAPE_%": 15.7,
+      "P90_coverage_%": 57.9
+    },
+    {
+      "model": "LSTM-Quantile (q10/q50/q90)",
+      "RMSE": 49.124,
+      "MAPE_%": 16.69,
+      "P90_coverage_%": 92.7
+    },
+    {
+      "model": "Transformer NLL-only (ours w/o WGAN)",
+      "RMSE": 55.03,
+      "MAPE_%": 16.76,
+      "P90_coverage_%": 90.0
+    }
+  ],
+  "pareto_k_sweep": {
+    "k": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "SLO_violation_%": [
+      100.0,
+      33.33333333333333,
+      33.33333333333333,
+      33.33333333333333,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "total_cost": [
+      120.0,
+      132.0,
+      132.0,
+      132.0,
+      144.0,
+      144.0,
+      144.0
+    ],
+    "reactive_hpa": {
+      "SLO_violation_%": 0.0,
+      "avg_cost_per_step": 13.75,
+      "total_cost": 165.0,
+      "avg_latency_x": 1.0,
+      "avg_replicas": 13.75,
+      "max_replicas": 14
+    }
+  },
+  "reactive_hpa": {
+    "SLO_violation_%": 0.0,
+    "avg_cost_per_step": 13.75,
+    "total_cost": 165.0,
+    "avg_latency_x": 1.0,
+    "avg_replicas": 13.75,
+    "max_replicas": 14
+  },
+  "proactive_k=1.5": {
+    "SLO_violation_%": 0.0,
+    "avg_cost_per_step": 12.0,
+    "total_cost": 144.0,
+    "avg_latency_x": 1.0,
+    "avg_replicas": 12.0,
+    "max_replicas": 12
+  },
+  "cost_change_vs_hpa_%": 12.7,
+  "slo_violations_proactive_%": 0.0,
+  "wall_sec": 14.6,
+  "stages": {
+    "revision": {
+      "status": "ok",
+      "sec": 10.5,
+      "cmd": [
+        "/home/z/.venv/bin/python",
+        "revision_experiments.py",
+        "--data-dir",
+        "outputs/data",
+        "--checkpoint",
+        "outputs/train/best.pt",
+        "--ablation-checkpoint",
+        "outputs/ablation/best.pt",
+        "--bench-dir",
+        "outputs/benchmarks",
+        "--out-dir",
+        "outputs/revision",
+        "--service-rate",
+        "8.0",
+        "--rho-slo",
+        "0.85",
+        "--device",
+        "auto"
+      ]
+    },
+    "latency": {
+      "status": "ok",
+      "sec": 4.1,
+      "cmd": [
+        "/home/z/.venv/bin/python",
+        "revision_latency.py",
+        "--train-dir",
+        "outputs/train",
+        "--out",
+        "outputs/revision/latency_full.json"
+      ]
+    }
+  }
+}

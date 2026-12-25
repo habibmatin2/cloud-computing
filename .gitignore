@@ -1,0 +1,13 @@
+# raw datasets (download via download_data.py)
+/data/
+# full run outputs at repo root (a trimmed snapshot lives in results/)
+/outputs/
+/outputs_*/
+# checkpoints / large binaries
+*.pt
+*.npz
+*.pth
+*.zip
+__pycache__/
+*.pyc
+.venv/

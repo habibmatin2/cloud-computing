@@ -1,0 +1,39 @@
+{
+  "source": "demo",
+  "resample": "5min",
+  "scale": "robust",
+  "features": [
+    "cpu_util",
+    "mem_util",
+    "net_in",
+    "net_out"
+  ],
+  "n_features": 4,
+  "t_in": 60,
+  "t_out": 12,
+  "stride": 1,
+  "n_slots_total": 8064,
+  "n_windows": {
+    "train": 6380,
+    "val": 735,
+    "test": 736
+  },
+  "scale_stats": {
+    "cpu_util": {
+      "center": 32.21038317581758,
+      "scale": 38.22780158645849
+    },
+    "mem_util": {
+      "center": 43.98769293347712,
+      "scale": 34.44392901801061
+    },
+    "net_in": {
+      "center": 319.9317623713592,
+      "scale": 381.35701393332744
+    },
+    "net_out": {
+      "center": 257.99174619566935,
+      "scale": 306.09200597931084
+    }
+  }
+}

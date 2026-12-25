@@ -1,0 +1,29 @@
+{
+  "source": "google",
+  "resample": "5min",
+  "scale": "robust",
+  "features": [
+    "cpu_util",
+    "mem_util"
+  ],
+  "n_features": 2,
+  "t_in": 60,
+  "t_out": 12,
+  "stride": 1,
+  "n_slots_total": 8929,
+  "n_windows": {
+    "train": 7072,
+    "val": 822,
+    "test": 822
+  },
+  "scale_stats": {
+    "cpu_util": {
+      "center": 0.27117190169272637,
+      "scale": 0.15848520872104088
+    },
+    "mem_util": {
+      "center": 0.13558720163809593,
+      "scale": 0.06519289615962598
+    }
+  }
+}

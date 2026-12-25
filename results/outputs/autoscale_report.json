@@ -1,0 +1,25 @@
+{
+  "k": 2.0,
+  "service_rate": 8.0,
+  "rho_slo": 0.85,
+  "horizon_steps": 12,
+  "step_minutes": 5,
+  "results": {
+    "reactive_hpa": {
+      "SLO_violation_%": 0.0,
+      "avg_cost_per_step": 13.75,
+      "total_cost": 165.0,
+      "avg_latency_x": 1.0,
+      "avg_replicas": 13.75,
+      "max_replicas": 14
+    },
+    "proactive_mu_plus_2.0sigma": {
+      "SLO_violation_%": 0.0,
+      "avg_cost_per_step": 12.0,
+      "total_cost": 144.0,
+      "avg_latency_x": 1.0,
+      "avg_replicas": 12.0,
+      "max_replicas": 12
+    }
+  }
+}

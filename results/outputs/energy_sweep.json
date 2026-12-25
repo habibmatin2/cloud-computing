@@ -1,0 +1,375 @@
+{
+  "note": "\u06a9\u0627\u0631 \u06f3 \u0628\u0627\u0632\u062e\u0648\u0627\u0646: sweep \u0646\u0627\u0648\u06af\u0627\u0646 \u2014 \u0647\u0645\u0627\u0646 simulate_full\u061b utilization = \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0631\u067e\u0644\u06cc\u06a9\u0627\u06cc proactive \u00f7 (F\u00d7M)",
+  "k": 1.645,
+  "c": 8.0,
+  "rho": 0.85,
+  "s_start": 60,
+  "pred_file": "outputs/revision/preds_test.npz",
+  "sweep": [
+    {
+      "servers": 20,
+      "utilization_%": 6.93,
+      "results": {
+        "always-on": {
+          "policy": "always-on",
+          "energy_kwh": 195.164,
+          "avg_power_w": 3182.0,
+          "SLO_violation_%": 15.22,
+          "violations": 112,
+          "wake_transitions": 0,
+          "avg_active_servers": 20.0,
+          "avg_replicas": 4.85,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-power-machine": {
+          "policy": "reactive",
+          "energy_kwh": 26.977,
+          "avg_power_w": 439.8,
+          "SLO_violation_%": 15.76,
+          "violations": 116,
+          "wake_transitions": 4,
+          "avg_active_servers": 1.87,
+          "avg_replicas": 4.84,
+          "avg_freq_cap": 0.574,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "always-on-proactive": {
+          "policy": "always-on",
+          "energy_kwh": 195.164,
+          "avg_power_w": 3182.0,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 0,
+          "avg_active_servers": 20.0,
+          "avg_replicas": 5.55,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-consolidation": {
+          "policy": "reactive",
+          "energy_kwh": 28.001,
+          "avg_power_w": 456.5,
+          "SLO_violation_%": 2.58,
+          "violations": 19,
+          "wake_transitions": 8,
+          "avg_active_servers": 1.98,
+          "avg_replicas": 5.53,
+          "avg_freq_cap": 0.537,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "proactive": {
+          "policy": "proactive",
+          "energy_kwh": 24.21,
+          "avg_power_w": 394.7,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 12,
+          "avg_active_servers": 1.79,
+          "avg_replicas": 5.54,
+          "avg_freq_cap": 0.554,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        }
+      },
+      "pro_vs_reactive_power_machine_x": 0.897,
+      "saving_vs_reactive_consolidation_%": 13.5
+    },
+    {
+      "servers": 8,
+      "utilization_%": 17.34,
+      "results": {
+        "always-on": {
+          "policy": "always-on",
+          "energy_kwh": 84.764,
+          "avg_power_w": 1382.0,
+          "SLO_violation_%": 15.22,
+          "violations": 112,
+          "wake_transitions": 0,
+          "avg_active_servers": 8.0,
+          "avg_replicas": 4.85,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-power-machine": {
+          "policy": "reactive",
+          "energy_kwh": 24.667,
+          "avg_power_w": 402.2,
+          "SLO_violation_%": 15.76,
+          "violations": 116,
+          "wake_transitions": 4,
+          "avg_active_servers": 1.75,
+          "avg_replicas": 4.84,
+          "avg_freq_cap": 0.574,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "always-on-proactive": {
+          "policy": "always-on",
+          "energy_kwh": 84.764,
+          "avg_power_w": 1382.0,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 0,
+          "avg_active_servers": 8.0,
+          "avg_replicas": 5.55,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-consolidation": {
+          "policy": "reactive",
+          "energy_kwh": 25.691,
+          "avg_power_w": 418.9,
+          "SLO_violation_%": 2.58,
+          "violations": 19,
+          "wake_transitions": 8,
+          "avg_active_servers": 1.87,
+          "avg_replicas": 5.53,
+          "avg_freq_cap": 0.537,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "proactive": {
+          "policy": "proactive",
+          "energy_kwh": 24.06,
+          "avg_power_w": 392.3,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 12,
+          "avg_active_servers": 1.77,
+          "avg_replicas": 5.54,
+          "avg_freq_cap": 0.554,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        }
+      },
+      "pro_vs_reactive_power_machine_x": 0.975,
+      "saving_vs_reactive_consolidation_%": 6.3
+    },
+    {
+      "servers": 4,
+      "utilization_%": 34.67,
+      "results": {
+        "always-on": {
+          "policy": "always-on",
+          "energy_kwh": 47.964,
+          "avg_power_w": 782.0,
+          "SLO_violation_%": 15.22,
+          "violations": 112,
+          "wake_transitions": 0,
+          "avg_active_servers": 4.0,
+          "avg_replicas": 4.85,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-power-machine": {
+          "policy": "reactive",
+          "energy_kwh": 23.919,
+          "avg_power_w": 390.0,
+          "SLO_violation_%": 15.76,
+          "violations": 116,
+          "wake_transitions": 4,
+          "avg_active_servers": 1.71,
+          "avg_replicas": 4.84,
+          "avg_freq_cap": 0.575,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "always-on-proactive": {
+          "policy": "always-on",
+          "energy_kwh": 47.964,
+          "avg_power_w": 782.0,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 0,
+          "avg_active_servers": 4.0,
+          "avg_replicas": 5.55,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "reactive-consolidation": {
+          "policy": "reactive",
+          "energy_kwh": 24.943,
+          "avg_power_w": 406.7,
+          "SLO_violation_%": 2.58,
+          "violations": 19,
+          "wake_transitions": 8,
+          "avg_active_servers": 1.83,
+          "avg_replicas": 5.53,
+          "avg_freq_cap": 0.538,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        },
+        "proactive": {
+          "policy": "proactive",
+          "energy_kwh": 24.014,
+          "avg_power_w": 391.5,
+          "SLO_violation_%": 2.31,
+          "violations": 17,
+          "wake_transitions": 12,
+          "avg_active_servers": 1.76,
+          "avg_replicas": 5.54,
+          "avg_freq_cap": 0.555,
+          "fleet_ceiling_slots": 0,
+          "hours": 61.33
+        }
+      },
+      "pro_vs_reactive_power_machine_x": 1.004,
+      "saving_vs_reactive_consolidation_%": 3.7
+    },
+    {
+      "servers": 2,
+      "utilization_%": 69.34,
+      "results": {
+        "always-on": {
+          "policy": "always-on",
+          "energy_kwh": 29.228,
+          "avg_power_w": 476.5,
+          "SLO_violation_%": 21.47,
+          "violations": 158,
+          "wake_transitions": 0,
+          "avg_active_servers": 2.0,
+          "avg_replicas": 4.59,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 61,
+          "hours": 61.33
+        },
+        "reactive-power-machine": {
+          "policy": "reactive",
+          "energy_kwh": 22.742,
+          "avg_power_w": 370.8,
+          "SLO_violation_%": 22.01,
+          "violations": 162,
+          "wake_transitions": 3,
+          "avg_active_servers": 1.58,
+          "avg_replicas": 4.59,
+          "avg_freq_cap": 0.602,
+          "fleet_ceiling_slots": 61,
+          "hours": 61.33
+        },
+        "always-on-proactive": {
+          "policy": "always-on",
+          "energy_kwh": 29.228,
+          "avg_power_w": 476.5,
+          "SLO_violation_%": 7.74,
+          "violations": 57,
+          "wake_transitions": 0,
+          "avg_active_servers": 2.0,
+          "avg_replicas": 5.27,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 76,
+          "hours": 61.33
+        },
+        "reactive-consolidation": {
+          "policy": "reactive",
+          "energy_kwh": 23.304,
+          "avg_power_w": 380.0,
+          "SLO_violation_%": 8.02,
+          "violations": 59,
+          "wake_transitions": 4,
+          "avg_active_servers": 1.66,
+          "avg_replicas": 5.26,
+          "avg_freq_cap": 0.574,
+          "fleet_ceiling_slots": 76,
+          "hours": 61.33
+        },
+        "proactive": {
+          "policy": "proactive",
+          "energy_kwh": 22.922,
+          "avg_power_w": 373.7,
+          "SLO_violation_%": 7.74,
+          "violations": 57,
+          "wake_transitions": 7,
+          "avg_active_servers": 1.63,
+          "avg_replicas": 5.26,
+          "avg_freq_cap": 0.583,
+          "fleet_ceiling_slots": 76,
+          "hours": 61.33
+        }
+      },
+      "pro_vs_reactive_power_machine_x": 1.008,
+      "saving_vs_reactive_consolidation_%": 1.6
+    },
+    {
+      "servers": 1,
+      "utilization_%": 138.69,
+      "results": {
+        "always-on": {
+          "policy": "always-on",
+          "energy_kwh": 17.736,
+          "avg_power_w": 289.2,
+          "SLO_violation_%": 58.97,
+          "violations": 434,
+          "wake_transitions": 0,
+          "avg_active_servers": 1.0,
+          "avg_replicas": 3.19,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 400,
+          "hours": 61.33
+        },
+        "reactive-power-machine": {
+          "policy": "reactive",
+          "energy_kwh": 16.947,
+          "avg_power_w": 276.3,
+          "SLO_violation_%": 58.97,
+          "violations": 434,
+          "wake_transitions": 0,
+          "avg_active_servers": 1.0,
+          "avg_replicas": 3.19,
+          "avg_freq_cap": 0.764,
+          "fleet_ceiling_slots": 400,
+          "hours": 61.33
+        },
+        "always-on-proactive": {
+          "policy": "always-on",
+          "energy_kwh": 17.736,
+          "avg_power_w": 289.2,
+          "SLO_violation_%": 53.4,
+          "violations": 393,
+          "wake_transitions": 0,
+          "avg_active_servers": 1.0,
+          "avg_replicas": 3.5,
+          "avg_freq_cap": 1.0,
+          "fleet_ceiling_slots": 449,
+          "hours": 61.33
+        },
+        "reactive-consolidation": {
+          "policy": "reactive",
+          "energy_kwh": 16.947,
+          "avg_power_w": 276.3,
+          "SLO_violation_%": 53.4,
+          "violations": 393,
+          "wake_transitions": 0,
+          "avg_active_servers": 1.0,
+          "avg_replicas": 3.5,
+          "avg_freq_cap": 0.764,
+          "fleet_ceiling_slots": 449,
+          "hours": 61.33
+        },
+        "proactive": {
+          "policy": "proactive",
+          "energy_kwh": 16.947,
+          "avg_power_w": 276.3,
+          "SLO_violation_%": 53.4,
+          "violations": 393,
+          "wake_transitions": 0,
+          "avg_active_servers": 1.0,
+          "avg_replicas": 3.5,
+          "avg_freq_cap": 0.764,
+          "fleet_ceiling_slots": 449,
+          "hours": 61.33
+        }
+      },
+      "pro_vs_reactive_power_machine_x": 1.0,
+      "saving_vs_reactive_consolidation_%": 0.0
+    }
+  ]
+}

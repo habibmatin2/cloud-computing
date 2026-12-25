@@ -1,0 +1,21 @@
+{
+  "gen128": {
+    "mean_ms": 3.109,
+    "p50_ms": 2.179,
+    "p95_ms": 2.684,
+    "params": 798216
+  },
+  "gen64": {
+    "mean_ms": 2.27,
+    "p50_ms": 1.512,
+    "p95_ms": 1.905,
+    "params": 285064
+  },
+  "lstm": {
+    "mean_ms": 1.265,
+    "p50_ms": 0.888,
+    "p95_ms": 1.072,
+    "params": 203800
+  },
+  "note": "batch=1, CPU, threads=2, 150 iterations after 20 warmup"
+}

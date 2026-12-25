@@ -1,0 +1,766 @@
+{
+  "epsilon": 0.05,
+  "z_floor": 1.6449,
+  "k_star_val": 1.6448536269514722,
+  "c_rep": 8.0,
+  "rho_slo": 0.85,
+  "s_start": 72,
+  "n_test_slots": 724,
+  "n_val_slots": 723,
+  "sweep_val": {
+    "0.0": {
+      "SLO_violation_%": 32.78,
+      "violations": 237,
+      "n_slots": 723,
+      "total_cost": 3638,
+      "avg_cost_per_slot": 5.03,
+      "avg_replicas": 5.03,
+      "max_replicas": 10,
+      "scale_actions": 58,
+      "actions_per_hour": 0.96,
+      "replica_churn_total": 58
+    },
+    "0.5": {
+      "SLO_violation_%": 19.09,
+      "violations": 138,
+      "n_slots": 723,
+      "total_cost": 3879,
+      "avg_cost_per_slot": 5.37,
+      "avg_replicas": 5.37,
+      "max_replicas": 11,
+      "scale_actions": 69,
+      "actions_per_hour": 1.15,
+      "replica_churn_total": 69
+    },
+    "1.0": {
+      "SLO_violation_%": 10.24,
+      "violations": 74,
+      "n_slots": 723,
+      "total_cost": 4123,
+      "avg_cost_per_slot": 5.7,
+      "avg_replicas": 5.7,
+      "max_replicas": 11,
+      "scale_actions": 61,
+      "actions_per_hour": 1.01,
+      "replica_churn_total": 61
+    },
+    "1.25": {
+      "SLO_violation_%": 7.61,
+      "violations": 55,
+      "n_slots": 723,
+      "total_cost": 4238,
+      "avg_cost_per_slot": 5.86,
+      "avg_replicas": 5.86,
+      "max_replicas": 11,
+      "scale_actions": 61,
+      "actions_per_hour": 1.01,
+      "replica_churn_total": 61
+    },
+    "1.5": {
+      "SLO_violation_%": 5.39,
+      "violations": 39,
+      "n_slots": 723,
+      "total_cost": 4328,
+      "avg_cost_per_slot": 5.99,
+      "avg_replicas": 5.99,
+      "max_replicas": 11,
+      "scale_actions": 56,
+      "actions_per_hour": 0.93,
+      "replica_churn_total": 56
+    },
+    "1.645": {
+      "SLO_violation_%": 4.43,
+      "violations": 32,
+      "n_slots": 723,
+      "total_cost": 4392,
+      "avg_cost_per_slot": 6.07,
+      "avg_replicas": 6.07,
+      "max_replicas": 12,
+      "scale_actions": 59,
+      "actions_per_hour": 0.98,
+      "replica_churn_total": 59
+    },
+    "1.75": {
+      "SLO_violation_%": 3.87,
+      "violations": 28,
+      "n_slots": 723,
+      "total_cost": 4434,
+      "avg_cost_per_slot": 6.13,
+      "avg_replicas": 6.13,
+      "max_replicas": 12,
+      "scale_actions": 67,
+      "actions_per_hour": 1.11,
+      "replica_churn_total": 67
+    },
+    "2.0": {
+      "SLO_violation_%": 3.46,
+      "violations": 25,
+      "n_slots": 723,
+      "total_cost": 4547,
+      "avg_cost_per_slot": 6.29,
+      "avg_replicas": 6.29,
+      "max_replicas": 12,
+      "scale_actions": 65,
+      "actions_per_hour": 1.08,
+      "replica_churn_total": 65
+    },
+    "2.25": {
+      "SLO_violation_%": 2.9,
+      "violations": 21,
+      "n_slots": 723,
+      "total_cost": 4672,
+      "avg_cost_per_slot": 6.46,
+      "avg_replicas": 6.46,
+      "max_replicas": 12,
+      "scale_actions": 73,
+      "actions_per_hour": 1.21,
+      "replica_churn_total": 73
+    },
+    "2.5": {
+      "SLO_violation_%": 1.38,
+      "violations": 10,
+      "n_slots": 723,
+      "total_cost": 4791,
+      "avg_cost_per_slot": 6.63,
+      "avg_replicas": 6.63,
+      "max_replicas": 12,
+      "scale_actions": 72,
+      "actions_per_hour": 1.2,
+      "replica_churn_total": 72
+    },
+    "3.0": {
+      "SLO_violation_%": 1.11,
+      "violations": 8,
+      "n_slots": 723,
+      "total_cost": 5022,
+      "avg_cost_per_slot": 6.95,
+      "avg_replicas": 6.95,
+      "max_replicas": 13,
+      "scale_actions": 70,
+      "actions_per_hour": 1.16,
+      "replica_churn_total": 70
+    }
+  },
+  "sweep_test": {
+    "0.0": {
+      "SLO_violation_%": 18.23,
+      "violations": 132,
+      "n_slots": 724,
+      "total_cost": 3422,
+      "avg_cost_per_slot": 4.73,
+      "avg_replicas": 4.73,
+      "max_replicas": 11,
+      "scale_actions": 59,
+      "actions_per_hour": 0.98,
+      "replica_churn_total": 61
+    },
+    "0.5": {
+      "SLO_violation_%": 10.36,
+      "violations": 75,
+      "n_slots": 724,
+      "total_cost": 3654,
+      "avg_cost_per_slot": 5.05,
+      "avg_replicas": 5.05,
+      "max_replicas": 12,
+      "scale_actions": 71,
+      "actions_per_hour": 1.18,
+      "replica_churn_total": 73
+    },
+    "1.0": {
+      "SLO_violation_%": 4.56,
+      "violations": 33,
+      "n_slots": 724,
+      "total_cost": 3880,
+      "avg_cost_per_slot": 5.36,
+      "avg_replicas": 5.36,
+      "max_replicas": 12,
+      "scale_actions": 70,
+      "actions_per_hour": 1.16,
+      "replica_churn_total": 74
+    },
+    "1.25": {
+      "SLO_violation_%": 3.31,
+      "violations": 24,
+      "n_slots": 724,
+      "total_cost": 4004,
+      "avg_cost_per_slot": 5.53,
+      "avg_replicas": 5.53,
+      "max_replicas": 12,
+      "scale_actions": 69,
+      "actions_per_hour": 1.14,
+      "replica_churn_total": 74
+    },
+    "1.5": {
+      "SLO_violation_%": 2.35,
+      "violations": 17,
+      "n_slots": 724,
+      "total_cost": 4126,
+      "avg_cost_per_slot": 5.7,
+      "avg_replicas": 5.7,
+      "max_replicas": 12,
+      "scale_actions": 81,
+      "actions_per_hour": 1.34,
+      "replica_churn_total": 88
+    },
+    "1.645": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4212,
+      "avg_cost_per_slot": 5.82,
+      "avg_replicas": 5.82,
+      "max_replicas": 12,
+      "scale_actions": 68,
+      "actions_per_hour": 1.13,
+      "replica_churn_total": 75
+    },
+    "1.75": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4248,
+      "avg_cost_per_slot": 5.87,
+      "avg_replicas": 5.87,
+      "max_replicas": 13,
+      "scale_actions": 80,
+      "actions_per_hour": 1.33,
+      "replica_churn_total": 87
+    },
+    "2.0": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4359,
+      "avg_cost_per_slot": 6.02,
+      "avg_replicas": 6.02,
+      "max_replicas": 13,
+      "scale_actions": 71,
+      "actions_per_hour": 1.18,
+      "replica_churn_total": 81
+    },
+    "2.25": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4472,
+      "avg_cost_per_slot": 6.18,
+      "avg_replicas": 6.18,
+      "max_replicas": 13,
+      "scale_actions": 73,
+      "actions_per_hour": 1.21,
+      "replica_churn_total": 82
+    },
+    "2.5": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4573,
+      "avg_cost_per_slot": 6.32,
+      "avg_replicas": 6.32,
+      "max_replicas": 14,
+      "scale_actions": 73,
+      "actions_per_hour": 1.21,
+      "replica_churn_total": 84
+    },
+    "3.0": {
+      "SLO_violation_%": 1.66,
+      "violations": 12,
+      "n_slots": 724,
+      "total_cost": 4839,
+      "avg_cost_per_slot": 6.68,
+      "avg_replicas": 6.68,
+      "max_replicas": 16,
+      "scale_actions": 68,
+      "actions_per_hour": 1.13,
+      "replica_churn_total": 82
+    }
+  },
+  "hpa_tuning": {
+    "grid": [
+      0.95,
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7,
+      0.65,
+      0.6
+    ],
+    "theta_star": 0.7,
+    "selection": "min val cost s.t. val violations <= 100*eps",
+    "val_stats": {
+      "0.95": {
+        "SLO_violation_%": 48.69,
+        "violations": 352,
+        "n_slots": 723,
+        "total_cost": 3436,
+        "avg_cost_per_slot": 4.75,
+        "avg_replicas": 4.75,
+        "max_replicas": 10,
+        "scale_actions": 55,
+        "actions_per_hour": 0.91,
+        "replica_churn_total": 55
+      },
+      "0.9": {
+        "SLO_violation_%": 35.41,
+        "violations": 256,
+        "n_slots": 723,
+        "total_cost": 3593,
+        "avg_cost_per_slot": 4.97,
+        "avg_replicas": 4.97,
+        "max_replicas": 11,
+        "scale_actions": 67,
+        "actions_per_hour": 1.11,
+        "replica_churn_total": 67
+      },
+      "0.85": {
+        "SLO_violation_%": 18.53,
+        "violations": 134,
+        "n_slots": 723,
+        "total_cost": 3806,
+        "avg_cost_per_slot": 5.26,
+        "avg_replicas": 5.26,
+        "max_replicas": 12,
+        "scale_actions": 69,
+        "actions_per_hour": 1.15,
+        "replica_churn_total": 69
+      },
+      "0.8": {
+        "SLO_violation_%": 9.68,
+        "violations": 70,
+        "n_slots": 723,
+        "total_cost": 4014,
+        "avg_cost_per_slot": 5.55,
+        "avg_replicas": 5.55,
+        "max_replicas": 12,
+        "scale_actions": 78,
+        "actions_per_hour": 1.29,
+        "replica_churn_total": 78
+      },
+      "0.75": {
+        "SLO_violation_%": 6.09,
+        "violations": 44,
+        "n_slots": 723,
+        "total_cost": 4254,
+        "avg_cost_per_slot": 5.88,
+        "avg_replicas": 5.88,
+        "max_replicas": 13,
+        "scale_actions": 91,
+        "actions_per_hour": 1.51,
+        "replica_churn_total": 91
+      },
+      "0.7": {
+        "SLO_violation_%": 4.84,
+        "violations": 35,
+        "n_slots": 723,
+        "total_cost": 4545,
+        "avg_cost_per_slot": 6.29,
+        "avg_replicas": 6.29,
+        "max_replicas": 14,
+        "scale_actions": 92,
+        "actions_per_hour": 1.53,
+        "replica_churn_total": 92
+      },
+      "0.65": {
+        "SLO_violation_%": 4.29,
+        "violations": 31,
+        "n_slots": 723,
+        "total_cost": 4875,
+        "avg_cost_per_slot": 6.74,
+        "avg_replicas": 6.74,
+        "max_replicas": 15,
+        "scale_actions": 98,
+        "actions_per_hour": 1.63,
+        "replica_churn_total": 98
+      },
+      "0.6": {
+        "SLO_violation_%": 3.18,
+        "violations": 23,
+        "n_slots": 723,
+        "total_cost": 5245,
+        "avg_cost_per_slot": 7.25,
+        "avg_replicas": 7.25,
+        "max_replicas": 16,
+        "scale_actions": 110,
+        "actions_per_hour": 1.83,
+        "replica_churn_total": 110
+      }
+    }
+  },
+  "boot_axis": {
+    "boot=0": {
+      "proposed 1-step": {
+        "SLO_violation_%": 1.66,
+        "violations": 12,
+        "n_slots": 724,
+        "total_cost": 3962,
+        "avg_cost_per_slot": 5.47,
+        "avg_replicas": 5.47,
+        "max_replicas": 13,
+        "scale_actions": 129,
+        "actions_per_hour": 2.14,
+        "replica_churn_total": 129
+      },
+      "proposed 12-step": {
+        "SLO_violation_%": 1.8,
+        "violations": 13,
+        "n_slots": 724,
+        "total_cost": 4212,
+        "avg_cost_per_slot": 5.82,
+        "avg_replicas": 5.82,
+        "max_replicas": 12,
+        "scale_actions": 68,
+        "actions_per_hour": 1.13,
+        "replica_churn_total": 75
+      },
+      "HPA tuned on val": {
+        "SLO_violation_%": 2.62,
+        "violations": 19,
+        "n_slots": 724,
+        "total_cost": 4099,
+        "avg_cost_per_slot": 5.66,
+        "avg_replicas": 5.66,
+        "max_replicas": 18,
+        "scale_actions": 77,
+        "actions_per_hour": 1.28,
+        "replica_churn_total": 77
+      }
+    },
+    "boot=1": {
+      "proposed 1-step": {
+        "SLO_violation_%": 1.8,
+        "violations": 13,
+        "n_slots": 724,
+        "total_cost": 3979,
+        "avg_cost_per_slot": 5.5,
+        "avg_replicas": 5.5,
+        "max_replicas": 13,
+        "scale_actions": 77,
+        "actions_per_hour": 1.28,
+        "replica_churn_total": 77
+      },
+      "proposed 12-step": {
+        "SLO_violation_%": 1.93,
+        "violations": 14,
+        "n_slots": 724,
+        "total_cost": 4218,
+        "avg_cost_per_slot": 5.83,
+        "avg_replicas": 5.83,
+        "max_replicas": 12,
+        "scale_actions": 48,
+        "actions_per_hour": 0.8,
+        "replica_churn_total": 61
+      },
+      "HPA tuned on val": {
+        "SLO_violation_%": 3.59,
+        "violations": 26,
+        "n_slots": 724,
+        "total_cost": 4131,
+        "avg_cost_per_slot": 5.71,
+        "avg_replicas": 5.71,
+        "max_replicas": 18,
+        "scale_actions": 68,
+        "actions_per_hour": 1.13,
+        "replica_churn_total": 73
+      }
+    },
+    "boot=2": {
+      "proposed 1-step": {
+        "SLO_violation_%": 2.21,
+        "violations": 16,
+        "n_slots": 724,
+        "total_cost": 3984,
+        "avg_cost_per_slot": 5.5,
+        "avg_replicas": 5.5,
+        "max_replicas": 13,
+        "scale_actions": 58,
+        "actions_per_hour": 0.96,
+        "replica_churn_total": 59
+      },
+      "proposed 12-step": {
+        "SLO_violation_%": 2.21,
+        "violations": 16,
+        "n_slots": 724,
+        "total_cost": 4229,
+        "avg_cost_per_slot": 5.84,
+        "avg_replicas": 5.84,
+        "max_replicas": 12,
+        "scale_actions": 43,
+        "actions_per_hour": 0.71,
+        "replica_churn_total": 51
+      },
+      "HPA tuned on val": {
+        "SLO_violation_%": 4.56,
+        "violations": 33,
+        "n_slots": 724,
+        "total_cost": 4148,
+        "avg_cost_per_slot": 5.73,
+        "avg_replicas": 5.73,
+        "max_replicas": 18,
+        "scale_actions": 61,
+        "actions_per_hour": 1.01,
+        "replica_churn_total": 67
+      }
+    }
+  },
+  "allocator_axis": {
+    "oracle (clairvoyant lower bound)": {
+      "SLO_violation_%": 0.0,
+      "violations": 0,
+      "n_slots": 724,
+      "total_cost": 3401,
+      "avg_cost_per_slot": 4.7,
+      "avg_replicas": 4.7,
+      "max_replicas": 15,
+      "scale_actions": 162,
+      "actions_per_hour": 2.69,
+      "replica_churn_total": 168
+    },
+    "HPA reactive (target 0.85)": {
+      "SLO_violation_%": 14.64,
+      "violations": 106,
+      "n_slots": 724,
+      "total_cost": 3452,
+      "avg_cost_per_slot": 4.77,
+      "avg_replicas": 4.77,
+      "max_replicas": 15,
+      "scale_actions": 72,
+      "actions_per_hour": 1.19,
+      "replica_churn_total": 72
+    },
+    "HPA reactive (\u03b8*=0.70 tuned on val)": {
+      "SLO_violation_%": 2.62,
+      "violations": 19,
+      "n_slots": 724,
+      "total_cost": 4099,
+      "avg_cost_per_slot": 5.66,
+      "avg_replicas": 5.66,
+      "max_replicas": 18,
+      "scale_actions": 77,
+      "actions_per_hour": 1.28,
+      "replica_churn_total": 77
+    },
+    "mean-only allocator (k=0)": {
+      "SLO_violation_%": 18.23,
+      "violations": 132,
+      "n_slots": 724,
+      "total_cost": 3422,
+      "avg_cost_per_slot": 4.73,
+      "avg_replicas": 4.73,
+      "max_replicas": 11,
+      "scale_actions": 59,
+      "actions_per_hour": 0.98,
+      "replica_churn_total": 61
+    },
+    "fixed margin (k=1.0)": {
+      "SLO_violation_%": 4.56,
+      "violations": 33,
+      "n_slots": 724,
+      "total_cost": 3880,
+      "avg_cost_per_slot": 5.36,
+      "avg_replicas": 5.36,
+      "max_replicas": 12,
+      "scale_actions": 70,
+      "actions_per_hour": 1.16,
+      "replica_churn_total": 74
+    },
+    "proposed 1-step (k=z_eps)": {
+      "SLO_violation_%": 1.66,
+      "violations": 12,
+      "n_slots": 724,
+      "total_cost": 3962,
+      "avg_cost_per_slot": 5.47,
+      "avg_replicas": 5.47,
+      "max_replicas": 13,
+      "scale_actions": 129,
+      "actions_per_hour": 2.14,
+      "replica_churn_total": 129
+    },
+    "proposed 12-step (k=z_eps=1.64)": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4212,
+      "avg_cost_per_slot": 5.82,
+      "avg_replicas": 5.82,
+      "max_replicas": 12,
+      "scale_actions": 68,
+      "actions_per_hour": 1.13,
+      "replica_churn_total": 75
+    }
+  },
+  "forecaster_axis": {
+    "proposed": {
+      "SLO_violation_%": 1.8,
+      "violations": 13,
+      "n_slots": 724,
+      "total_cost": 4212,
+      "avg_cost_per_slot": 5.82,
+      "avg_replicas": 5.82,
+      "max_replicas": 12,
+      "scale_actions": 68,
+      "actions_per_hour": 1.13,
+      "replica_churn_total": 75
+    },
+    "ablation (no WGAN)": {
+      "SLO_violation_%": 2.21,
+      "violations": 16,
+      "n_slots": 724,
+      "total_cost": 4274,
+      "avg_cost_per_slot": 5.9,
+      "avg_replicas": 5.9,
+      "max_replicas": 15,
+      "scale_actions": 83,
+      "actions_per_hour": 1.38,
+      "replica_churn_total": 93
+    },
+    "LSTM": {
+      "SLO_violation_%": 18.09,
+      "violations": 131,
+      "n_slots": 724,
+      "total_cost": 3483,
+      "avg_cost_per_slot": 4.81,
+      "avg_replicas": 4.81,
+      "max_replicas": 12,
+      "scale_actions": 69,
+      "actions_per_hour": 1.14,
+      "replica_churn_total": 70
+    },
+    "BiLSTM": {
+      "SLO_violation_%": 17.82,
+      "violations": 129,
+      "n_slots": 724,
+      "total_cost": 3467,
+      "avg_cost_per_slot": 4.79,
+      "avg_replicas": 4.79,
+      "max_replicas": 11,
+      "scale_actions": 78,
+      "actions_per_hour": 1.29,
+      "replica_churn_total": 80
+    },
+    "LSTM-Quantile": {
+      "SLO_violation_%": 1.93,
+      "violations": 14,
+      "n_slots": 724,
+      "total_cost": 4335,
+      "avg_cost_per_slot": 5.99,
+      "avg_replicas": 5.99,
+      "max_replicas": 13,
+      "scale_actions": 75,
+      "actions_per_hour": 1.24,
+      "replica_churn_total": 76
+    }
+  },
+  "accuracy_all_features": {
+    "proposed": {
+      "RMSE": 53.17,
+      "MAPE_%": 15.29,
+      "WAPE_%": 14.19,
+      "P90_coverage_%": 92.28
+    },
+    "ablation (no WGAN)": {
+      "RMSE": 55.03,
+      "MAPE_%": 16.76,
+      "WAPE_%": 14.92,
+      "P90_coverage_%": 89.99
+    },
+    "LSTM": {
+      "RMSE": 45.75,
+      "MAPE_%": 14.73,
+      "WAPE_%": 13.36,
+      "P90_coverage_%": 56.13
+    },
+    "BiLSTM": {
+      "RMSE": 46.86,
+      "MAPE_%": 15.7,
+      "WAPE_%": 13.47,
+      "P90_coverage_%": 57.94
+    },
+    "LSTM-Quantile": {
+      "RMSE": 49.12,
+      "MAPE_%": 16.69,
+      "WAPE_%": 14.47,
+      "P90_coverage_%": 92.68
+    }
+  },
+  "calibration": {
+    "proposed": {
+      "PICP_two_sided_%": {
+        "P50": 52.04936594202898,
+        "P80": 80.10643115942028,
+        "P90": 88.88134057971014,
+        "P95": 93.16123188405797
+      },
+      "interval_width_mean": {
+        "P50": 5.224068998140058,
+        "P80": 9.9258940571493,
+        "P90": 12.739747099992826,
+        "P95": 15.180344973559894
+      },
+      "interval_width_relative_%": {
+        "P50": 18.192838668823242,
+        "P80": 34.566959381103516,
+        "P90": 44.3662109375,
+        "P95": 52.8656005859375
+      },
+      "one_sided_P90_%": 92.37998188405797,
+      "interval_ECE_%": 1.2783061594202838,
+      "spearman_sigma_abserr": 0.25790992325324824,
+      "spearman_p": 3.431792114122624e-134,
+      "n_points": 8832,
+      "mean_load": 28.714977264404297
+    },
+    "ablation (no WGAN)": {
+      "PICP_two_sided_%": {
+        "P50": 48.414855072463766,
+        "P80": 78.79302536231883,
+        "P90": 88.28125,
+        "P95": 93.42164855072464
+      },
+      "interval_width_mean": {
+        "P50": 5.365276107079405,
+        "P80": 10.194191968977668,
+        "P90": 13.084103741769361,
+        "P95": 15.59067122062545
+      },
+      "interval_width_relative_%": {
+        "P50": 18.68459129333496,
+        "P80": 35.501304626464844,
+        "P90": 45.565433502197266,
+        "P95": 54.29456329345703
+      },
+      "one_sided_P90_%": 90.0475543478261,
+      "interval_ECE_%": 1.522305253623192,
+      "spearman_sigma_abserr": 0.32339365098334927,
+      "spearman_p": 4.0708102558554215e-214,
+      "n_points": 8832,
+      "mean_load": 28.714977264404297
+    },
+    "LSTM-Quantile": {
+      "PICP_two_sided_%": {
+        "P50": 45.83333333333333,
+        "P80": 74.7961956521739,
+        "P90": 85.59782608695652,
+        "P95": 91.44021739130434
+      },
+      "interval_width_mean": {
+        "P50": 5.330983037305185,
+        "P80": 10.12903406666158,
+        "P90": 13.000474479529236,
+        "P95": 15.491020808358625
+      },
+      "interval_width_relative_%": {
+        "P50": 18.565166473388672,
+        "P80": 35.274391174316406,
+        "P90": 45.27419662475586,
+        "P95": 53.94752883911133
+      },
+      "one_sided_P90_%": 93.61413043478261,
+      "interval_ECE_%": 4.333106884057977,
+      "spearman_sigma_abserr": 0.2876691704276467,
+      "spearman_p": 7.004419889331672e-168,
+      "n_points": 8832,
+      "mean_load": 28.714977264404297
+    }
+  }
+}
